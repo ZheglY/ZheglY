@@ -16,43 +16,15 @@ I build production-ready backend services with Python, strong data foundations, 
 
 ## Tech Stack
 
-**Backend**
-- Python
-- FastAPI
-- Django, Django REST Framework
-- SQLAlchemy
-- aiohttp
-- Celery
-- aiogram
-
-**Databases**
-- PostgreSQL
-- MySQL
-- MongoDB
-- ClickHouse
-
-**Caching & Messaging**
-- Redis
-- RabbitMQ
-
-**DevOps**
-- Docker, Docker Compose
-- Kubernetes
-- Nginx
-- Linux, Bash
-
-**Testing & Quality**
-- Pytest
-- Unit Testing
-
-**Monitoring**
-- Prometheus
-- Grafana
-
-**Tools**
-- Git, GitHub, GitLab
-- CI/CD
-- Jira
+| Area | Tools |
+| --- | --- |
+| Backend | Python, FastAPI, Django, Django REST Framework, SQLAlchemy, aiohttp, Celery, aiogram |
+| Databases | PostgreSQL, MySQL, MongoDB, ClickHouse |
+| Caching & Messaging | Redis, RabbitMQ |
+| DevOps | Docker, Docker Compose, Kubernetes, Nginx, Linux, Bash |
+| Testing & Quality | Pytest, Unit Testing |
+| Monitoring | Prometheus, Grafana |
+| Tools | Git, GitHub, GitLab, CI/CD, Jira |
 
 ## Badges
 
